@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What I Love — Contact</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="container nav">
+        <div class="logo"><i class="fa-solid fa-envelope"></i> Contact</div>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="books.html">Books</a>
+          <a href="movies.html">Movies</a>
+          <a href="music.html">Music</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </div>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <h1 class="center">Say hello</h1>
+          <p class="center muted">Share a recommendation or memory.</p>
+
+          <form action="#" method="post">
+            <div class="form-row">
+              <div>
+                <label for="name">Name</label>
+                <input id="name" type="text" name="name" required placeholder="Your name" />
+              </div>
+              <div>
+                <label for="age">Age</label>
+                <input id="age" type="number" name="age" required placeholder="Your age" />
+              </div>
+            </div>
+
+            <label for="satisfaction">Satisfaction level</label>
+            <input id="satisfaction" type="range" name="satisfaction" min="0" max="100" />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Tell me something you love..."></textarea>
+
+            <button class="btn" type="submit">Submit</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <div class="footer-note">© 2025 Contact</div>
+      </div>
+    </footer>
+  </body>
+</html>
